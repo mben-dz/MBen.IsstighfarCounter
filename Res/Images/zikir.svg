@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  width="512"
+  height="512"
+  viewBox="0 0 512 512"
+  xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <!-- Body gradient -->
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="100%" stop-color="#2E7D32"/>
+    </linearGradient>
+
+    <!-- Screen gradient -->
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8F5E9"/>
+      <stop offset="100%" stop-color="#C8E6C9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main body -->
+  <path
+    d="M256 48
+       C370 48 420 120 420 256
+       C420 392 340 464 256 464
+       C172 464 92 392 92 256
+       C92 120 142 48 256 48Z"
+    fill="url(#bodyGrad)"/>
+
+  <!-- Screen -->
+  <rect
+    x="148"
+    y="96"
+    rx="22"
+    ry="22"
+    width="216"
+    height="96"
+    fill="url(#screenGrad)"/>
+
+  <!-- Screen border -->
+  <rect
+    x="148"
+    y="96"
+    rx="22"
+    ry="22"
+    width="216"
+    height="96"
+    fill="none"
+    stroke="#1B5E20"
+    stroke-width="6"/>
+
+  <!-- Digital number -->
+  <text
+    x="256"
+    y="158"
+    text-anchor="middle"
+    font-size="56"
+    font-family="monospace"
+    fill="#1B5E20">
+    1234
+  </text>
+
+  <!-- Main button -->
+  <circle
+    cx="256"
+    cy="320"
+    r="76"
+    fill="#A5D6A7"/>
+
+  <circle
+    cx="256"
+    cy="320"
+    r="76"
+    fill="none"
+    stroke="#1B5E20"
+    stroke-width="8"/>
+
+  <!-- Button highlight -->
+  <circle
+    cx="256"
+    cy="300"
+    r="40"
+    fill="rgba(255,255,255,0.25)"/>
+
+  <!-- Side reset button -->
+  <circle
+    cx="352"
+    cy="260"
+    r="18"
+    fill="#FFCC80"/>
+
+  <circle
+    cx="352"
+    cy="260"
+    r="18"
+    fill="none"
+    stroke="#E65100"
+    stroke-width="4"/>
+
+</svg>

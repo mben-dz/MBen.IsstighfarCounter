@@ -1,0 +1,7 @@
+DigitalFont RCDATA "Res\\Fonts\\DIGITAL_DISMAY"
+SegoeFluentIcons RCDATA "Res\\Fonts\\SegoeFluentIcons"
+ClickedMP3 RCDATA "Res\\Audio\\ClickedMP3"
+Chebka_Black RCDATA "Res\\Images\\Chebka Black.png"
+Chebka_White RCDATA "Res\\Images\\Chebka.png"
+Beep_Alert_OGG RCDATA "Res\\Audio\\beep"
+Count_Click_OGG RCDATA "Res\\Audio\\count"
